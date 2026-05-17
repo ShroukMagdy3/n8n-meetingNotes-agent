@@ -23,7 +23,7 @@ n8n-meetingNotes-agent/
 │   ├── public/
 │   └── package.json
 └── server/          # Node.js backend
-    ├── index.js
+    ├── server.js
     └── package.json
 ```
 
@@ -33,7 +33,7 @@ n8n-meetingNotes-agent/
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (v18+)
+- [Node.js](https://nodejs.org/) (v20+)
 - A running [n8n](https://n8n.io/) instance (self-hosted or cloud)
 - An n8n workflow configured with a **Webhook** trigger and an AI node (e.g. OpenAI)
 
